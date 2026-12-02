@@ -1,0 +1,28 @@
+
+# Core ML and data processing
+numpy
+pandas
+scikit-learn
+joblib
+
+# Deep learning and NLP
+sentence-transformers
+transformers==4.57.6
+accelerate
+
+# PDF processing
+pypdf
+pdfplumber
+pytesseract   # optional OCR; also needs the Tesseract binary
+
+# Backend API
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# Local LLM integration
+ollama
+
+# Environment configuration
+python-dotenv

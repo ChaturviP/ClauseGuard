@@ -1,0 +1,19 @@
+,precision,recall,f1-score,support
+Acceptable Use and Prohibited Conduct,0.8,0.5714285714285714,0.6666666666666666,14.0
+Account Termination,0.0,0.0,0.0,4.0
+Agreement and General Provisions,0.5,0.1111111111111111,0.18181818181818182,9.0
+Consumer Rights and Remedies,0.0,0.0,0.0,1.0
+Dispute Resolution and Arbitration,0.625,1.0,0.7692307692307693,10.0
+Eligibility and Account Requirements,0.625,0.5555555555555556,0.5882352941176471,9.0
+Governing Law and Jurisdiction,0.0,0.0,0.0,5.0
+Indemnification,0.0,0.0,0.0,2.0
+Intellectual Property,0.5,0.875,0.6363636363636364,8.0
+Liability Limitation,0.375,0.375,0.375,8.0
+"Payment, Billing, Renewal and Cancellation",0.35714285714285715,0.8333333333333334,0.5,6.0
+Privacy and Data Collection,0.6666666666666666,0.8,0.7272727272727273,5.0
+Service Changes and Availability,1.0,0.2857142857142857,0.4444444444444444,7.0
+Third-Party Content and Advertising,0.0,0.0,0.0,1.0
+User Content and License,0.4375,0.7777777777777778,0.56,9.0
+accuracy,0.5306122448979592,0.5306122448979592,0.5306122448979592,0.5306122448979592
+macro avg,0.3924206349206349,0.41232804232804227,0.3632687813276049,98.0
+weighted avg,0.5202927599611273,0.5306122448979592,0.4779031239535441,98.0

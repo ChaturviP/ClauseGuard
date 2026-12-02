@@ -1,0 +1,14 @@
+{
+  "version": "V3",
+  "target": "risk_level",
+  "model_name": "tfidf_logistic_regression",
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "training_rows": 392,
+  "selection_method": "Training-only cross-validation Macro-F1",
+  "test_used_for_selection": false,
+  "artifact": "reports\\baseline_v3\\risk_level\\artifacts\\risk_level_model.joblib"
+}

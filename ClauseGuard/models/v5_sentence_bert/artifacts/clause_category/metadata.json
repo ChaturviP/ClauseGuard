@@ -1,0 +1,33 @@
+{
+  "version": "V5",
+  "target": "clause_category",
+  "model_name": "sentence_bert_linear_svm",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_path": "reports\\sentence_bert_v5\\encoder",
+  "embedding_dimension": 384,
+  "embedding_normalization": "L2 normalized",
+  "best_parameters": {
+    "C": 10.0
+  },
+  "cv_macro_f1": 0.6098795714177007,
+  "training_rows": 392,
+  "classes": [
+    "Acceptable Use and Prohibited Conduct",
+    "Account Termination",
+    "Agreement and General Provisions",
+    "Consumer Rights and Remedies",
+    "Dispute Resolution and Arbitration",
+    "Eligibility and Account Requirements",
+    "Governing Law and Jurisdiction",
+    "Indemnification",
+    "Intellectual Property",
+    "Liability Limitation",
+    "Payment, Billing, Renewal and Cancellation",
+    "Privacy and Data Collection",
+    "Service Changes and Availability",
+    "Third-Party Content and Advertising",
+    "User Content and License"
+  ],
+  "selection_method": "Training-only GridSearchCV Macro-F1",
+  "test_used_for_selection": false
+}

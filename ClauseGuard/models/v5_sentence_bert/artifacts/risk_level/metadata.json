@@ -1,0 +1,21 @@
+{
+  "version": "V5",
+  "target": "risk_level",
+  "model_name": "sentence_bert_linear_svm",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_path": "reports\\sentence_bert_v5\\encoder",
+  "embedding_dimension": 384,
+  "embedding_normalization": "L2 normalized",
+  "best_parameters": {
+    "C": 1.0
+  },
+  "cv_macro_f1": 0.5216932004599595,
+  "training_rows": 392,
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "selection_method": "Training-only GridSearchCV Macro-F1",
+  "test_used_for_selection": false
+}

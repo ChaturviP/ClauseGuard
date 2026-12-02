@@ -1,0 +1,5 @@
+,High,Low,Medium,__NO_MAJORITY__
+High,8,0,7,1
+Low,2,24,8,2
+Medium,7,11,27,1
+__NO_MAJORITY__,0,0,0,0

@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Runtime data (created when you upload documents)
+data/
+reports/inference_results/
+reports/document_processing/uploads/
+
+# Large / local-only model weights (over GitHub's 100 MB file limit)
+models/v6_distilbert/
+
+# Backups and scratch
+_backup*/
+*.bak
+*_backup.py
+*_pre_v7.py
+
+# Raw documents and dataset (keep out of a public repo)
+*.pdf
+*.xlsx
+
+# Secrets and editor files
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

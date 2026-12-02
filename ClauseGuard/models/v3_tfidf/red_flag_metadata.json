@@ -1,0 +1,13 @@
+{
+  "version": "V3",
+  "target": "red_flag",
+  "model_name": "tfidf_logistic_regression",
+  "classes": [
+    "False",
+    "True"
+  ],
+  "training_rows": 392,
+  "selection_method": "Training-only cross-validation Macro-F1",
+  "test_used_for_selection": false,
+  "artifact": "reports\\baseline_v3\\red_flag\\artifacts\\red_flag_model.joblib"
+}

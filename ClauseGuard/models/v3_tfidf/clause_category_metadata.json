@@ -1,0 +1,26 @@
+{
+  "version": "V3",
+  "target": "clause_category",
+  "model_name": "tfidf_linear_svm",
+  "classes": [
+    "Acceptable Use and Prohibited Conduct",
+    "Account Termination",
+    "Agreement and General Provisions",
+    "Consumer Rights and Remedies",
+    "Dispute Resolution and Arbitration",
+    "Eligibility and Account Requirements",
+    "Governing Law and Jurisdiction",
+    "Indemnification",
+    "Intellectual Property",
+    "Liability Limitation",
+    "Payment, Billing, Renewal and Cancellation",
+    "Privacy and Data Collection",
+    "Service Changes and Availability",
+    "Third-Party Content and Advertising",
+    "User Content and License"
+  ],
+  "training_rows": 392,
+  "selection_method": "Training-only cross-validation Macro-F1",
+  "test_used_for_selection": false,
+  "artifact": "reports\\baseline_v3\\clause_category\\artifacts\\clause_category_model.joblib"
+}

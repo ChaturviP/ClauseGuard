@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8
+reportlab>=4        # builds the test PDFs
+pandas>=2           # evaluation script only

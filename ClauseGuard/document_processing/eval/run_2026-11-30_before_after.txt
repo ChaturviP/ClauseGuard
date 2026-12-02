@@ -1,0 +1,30 @@
+Segmentation regression benchmark, 2026-11-30 (gold = Prime_Clauses of tos_prime_dataset_v3_final.xlsx, 490 clauses, 9 docs)
+Run: python eval/eval_segmentation.py prime.csv   (list_mode=group, now the default)
+Compare OLD vs NEW below; last_run.txt used an older gold CSV.
+
+== OLD (pipeline before 2026-11-30, list_mode=group)
+gold    pred  boundary_P  boundary_R  boundary_F1  F1_tol3  exact_clause  text_recall
+mode                                                                                         
+pdf   54.444  89.333       0.666       0.911        0.746    0.756         0.716        0.999
+text  54.444  70.667       0.790       0.981        0.869    0.873         0.859        0.999
+wrap  54.444  73.000       0.717       0.928        0.803    0.811         0.687        0.998
+
+== NEW (final, list_mode=group)
+gold    pred  boundary_P  boundary_R  boundary_F1  F1_tol3  exact_clause  text_recall
+mode                                                                                         
+pdf   54.444  60.889       0.813       0.889        0.845    0.852         0.743        0.999
+text  54.444  63.000       0.837       0.957        0.890    0.892         0.839        0.998
+wrap  54.444  64.778       0.776       0.916        0.837    0.843         0.710        0.998
+
+== For reference: OLD app setting (list_mode=split)
+gold    pred  boundary_P  boundary_R  boundary_F1  F1_tol3  exact_clause  text_recall
+mode                                                                                         
+pdf   54.444  98.222       0.598       0.912        0.704    0.716         0.692        0.999
+text  54.444  79.222       0.736       0.983        0.829    0.837         0.833        0.998
+wrap  54.444  82.222       0.656       0.930        0.761    0.772         0.658        0.998
+
+Changes: TOC/OCR-noise/navigation/running-header filtering, page-break sentence re-joining, fake-heading demotion,
+two-line headings joined, short-line blocks kept as one clause, publisher 'In short' boxes kept as plain_summary,
+ALL-CAPS enumerations without bullets merged, list_mode=group, word spacing from real space glyphs (pdf_extractor).
+Latest: image-bullet lists (lead-in ":" + lowercase items, ALL-CAPS items ending ";") and page-break sentences are merged;
+this groups real-world lists but costs ~0.003 F1 on gold docs whose annotators split bullets.
